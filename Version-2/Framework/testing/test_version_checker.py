@@ -23,7 +23,7 @@ def test_version_checker():
     
     # Initialize version checker with HPM repository
     checker = GitHubVersionChecker(
-        repo_url="juren53/HST-Metadata",
+        repo_url="juren53/HST-Metadata-Photos",
         current_version=__version__,
         timeout=10
     )

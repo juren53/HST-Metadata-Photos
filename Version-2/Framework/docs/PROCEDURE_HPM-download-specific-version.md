@@ -82,7 +82,7 @@ This method downloads a ZIP file of a specific version without requiring Git.
 
 Open your web browser and go to:
 ```
-https://github.com/juren53/HST-Metadata/releases
+https://github.com/juren53/HST-Metadata-Photos/releases
 ```
 
 ### Step 2: Find the Desired Version
@@ -121,7 +121,7 @@ cd %USERPROFILE%\Projects
 ### Step 2: Clone with Specific Tag
 
 ```bash
-git clone --branch v0.1.5 --depth 1 https://github.com/juren53/HST-Metadata.git HST-Metadata-v0.1.5
+git clone --branch v0.1.5 --depth 1 https://github.com/juren53/HST-Metadata-Photos.git HST-Metadata-v0.1.5
 ```
 
 Parameters:

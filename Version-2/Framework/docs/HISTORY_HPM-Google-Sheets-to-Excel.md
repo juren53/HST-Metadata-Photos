@@ -21,7 +21,7 @@ HSTL catalogers describe each batch of photos in a spreadsheet, one row per phot
 | :--- | :--- | :--- |
 | Early converters (`google-to-csv.py` and versions) | Google Sheet to CSV, before the framework existed | [`Version-2/dev/`](../../dev/) and [`Version-2/dev/archive/`](../../dev/archive/) |
 | Google Sheets type detection and conversion module (`google_sheets_utils.py`) | Detected whether a Google link pointed to a native Google Sheet or to an **Excel file stored in Google Drive**, and converted Excel files to Google Sheets with the Drive API | [`Version-2/dev/`](../../dev/), described in [README_Google Sheets Type Detection and Conversion Module.md](<../../dev/README_Google Sheets Type Detection and Conversion Module.md>) |
-| `g2c.py` with Google APIs | Step 2: read the sheet (or the Drive file, converting it first), wrote `export.csv` | Last Google version: [`g2c.py` at tag v0.1.5e](https://github.com/juren53/HST-Metadata/blob/v0.1.5e/Version-2/Framework/g2c.py). The current `g2c.py` reads Excel and keeps the name |
+| `g2c.py` with Google APIs | Step 2: read the sheet (or the Drive file, converting it first), wrote `export.csv` | Last Google version: [`g2c.py` at tag v0.1.5e](https://github.com/juren53/HST-Metadata-Photos/blob/v0.1.5e/Photos/Version-2/Framework/g2c.py). The current `g2c.py` reads Excel and keeps the name |
 | Step 1 URL dialog | Took and saved the Google URL (added 2025-12-07) | Replaced by the Excel file picker in v0.1.7 |
 | Google Form generator (`form_generator.py`) | Google Forms integration, added 2026-01-04 | [`archive/Google_form/`](../archive/Google_form/), with a [deprecation note](../archive/Google_form/README_DEPRECATION.md) |
 | `download_google_sheet.py` | Downloads a Google Sheet | [`Version-2/archive/`](../../archive/) |
@@ -30,17 +30,17 @@ HSTL catalogers describe each batch of photos in a spreadsheet, one row per phot
 | Valid URL guide | How to get a Google Sheets URL HPM accepts | [How-to-create-a-Valid-Google-Sheets-URL.md](../../dev/How-to-create-a-Valid-Google-Sheets-URL.md) |
 | Test sheet list | Links to the Google test spreadsheets, Test 3 to Test 8 | [LIST_GoogleWorksheets_URLs.md](../../LIST_GoogleWorksheets_URLs.md) |
 | Cleanup tool | Deletes the leftover Google token and client secret files from an installation | [tools/cleanup_google_auth.py](../tools/cleanup_google_auth.py) |
-| Issues | [#34](https://github.com/juren53/HST-Metadata/issues/34) "Improve the Google Worksheet connection to HSTL system"; [#42](https://github.com/juren53/HST-Metadata/issues/42) "Need to test for a valid Google Sheet URL before saving in Step 1". Both closed 2026-01-21 as no longer relevant after the move | GitHub |
+| Issues | [#34](https://github.com/juren53/HST-Metadata-Photos/issues/34) "Improve the Google Worksheet connection to HSTL system"; [#42](https://github.com/juren53/HST-Metadata-Photos/issues/42) "Need to test for a valid Google Sheet URL before saving in Step 1". Both closed 2026-01-21 as no longer relevant after the move | GitHub |
 
 ## 2. Why HPM moved to Excel
 
 ### What the record shows
 
 - **The spreadsheets were Excel files to begin with.** HSTL's cataloging spreadsheets are Excel workbooks (`.xlsx`). In Google Drive they open in Google Sheets but are not native Google Sheets, and the Sheets API cannot read them. HPM had to detect this and convert each one into a new Google Sheet through the Drive API, which needed full read/write Drive access. The type detection module was written for exactly this problem.
-- **It kept failing at that point.** On 2026-01-15, Step 2 stopped with "This is an Excel Spreadsheet and needs to be saved as a Google Sheet to process HSTL data", and the GUI crashed ([#42](https://github.com/juren53/HST-Metadata/issues/42)). The migration plan was written the next day.
+- **It kept failing at that point.** On 2026-01-15, Step 2 stopped with "This is an Excel Spreadsheet and needs to be saved as a Google Sheet to process HSTL data", and the GUI crashed ([#42](https://github.com/juren53/HST-Metadata-Photos/issues/42)). The migration plan was written the next day.
 - **Access errors.** If the spreadsheet was not shared with the Google account HPM signed in with, the Sheets API returned "403 The caller does not have permission". The fix was to share the sheet or delete the token files and sign in again ([fix note](../archive/FIX_Google-Sheet-Auth-problem.md)).
 - **Setup at every installation.** Each installation needed the OAuth client secret file next to the program and a browser sign-in on first use ([CREDENTIALS_SETUP.md](CREDENTIALS_SETUP.md)).
-- **Connecting the sheet was a known pain point.** Issue [#34](https://github.com/juren53/HST-Metadata/issues/34) asked to make it easier to connect the worksheet and to show Google errors in Step 1.
+- **Connecting the sheet was a known pain point.** Issue [#34](https://github.com/juren53/HST-Metadata-Photos/issues/34) asked to make it easier to connect the worksheet and to show Google errors in Step 1.
 
 ### Benefits the migration plan expected
 
@@ -71,7 +71,7 @@ Follow-up work: the Google Form code moved to `archive/` (2026-01-22, `f2c361b`)
 
 ## 4. Where to find the Google version
 
-- **Tag [`v0.1.5e`](https://github.com/juren53/HST-Metadata/tree/v0.1.5e)** (2026-01-15): the last release that used Google Sheets.
+- **Tag [`v0.1.5e`](https://github.com/juren53/HST-Metadata-Photos/tree/v0.1.5e)** (2026-01-15): the last release that used Google Sheets.
 - **Branch `feature/excel-migration-backup`**: the migration's backup branch, kept on GitHub.
 - **Git history** before commit `46653e5`: every Google-era file, including the original `g2c.py`, Step 1 and Step 2 dialogs.
 

@@ -94,7 +94,7 @@ After committing and pushing version changes:
    See "GitHub Release Procedure" section below for detailed template and instructions.
 
 3. **Verify**:
-   - Check release appears at: https://github.com/juren53/HST-Metadata/releases
+   - Check release appears at: https://github.com/juren53/HST-Metadata-Photos/releases
    - Test "Check for Updates" in HPM GUI to confirm version detection works
 
 ## GitHub Release Procedure
@@ -104,7 +104,7 @@ After committing and pushing version changes:
 ### Why This Is Required
 
 - **Git Tags** alone are NOT sufficient
-- The version checker queries the GitHub Releases API: `https://api.github.com/repos/juren53/HST-Metadata/releases/latest`
+- The version checker queries the GitHub Releases API: `https://api.github.com/repos/juren53/HST-Metadata-Photos/releases/latest`
 - Without a release, users will see "No releases available" even though tags exist
 - GitHub Releases provide structured release information, notes, and download URLs
 
@@ -135,7 +135,7 @@ After committing and pushing version changes:
 
 #### Option 2: Using GitHub Web Interface
 
-1. Navigate to: `https://github.com/juren53/HST-Metadata/releases/new`
+1. Navigate to: `https://github.com/juren53/HST-Metadata-Photos/releases/new`
 
 2. **Choose a tag**: Select your tag (e.g., `v0.1.7c`) from dropdown
 
@@ -183,14 +183,14 @@ Release Date: YYYY-MM-DD HH:MM CST
 - Why this matters to users
 - What problems it solves
 
-**Full Changelog**: https://github.com/juren53/HST-Metadata/blob/master/Photos/Version-2/Framework/CHANGELOG.md
+**Full Changelog**: https://github.com/juren53/HST-Metadata-Photos/blob/master/Version-2/Framework/CHANGELOG.md
 ```
 
 ### Verification
 
 After creating the release:
 
-1. Visit: `https://github.com/juren53/HST-Metadata/releases`
+1. Visit: `https://github.com/juren53/HST-Metadata-Photos/releases`
 2. Verify your release appears in the list
 3. Test the "Check for Updates" feature in HPM GUI
 4. Should now show proper version comparison instead of "No releases available"

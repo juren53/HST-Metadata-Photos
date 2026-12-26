@@ -124,18 +124,18 @@ You'll need this path later.
   ```
 - [ ] Clone the HPM repository:
   ```powershell
-  git clone https://github.com/juren53/HST-Metadata.git
+  git clone https://github.com/juren53/HST-Metadata-Photos.git
   ```
 - [ ] Navigate to the Framework directory:
   ```powershell
-  cd HST-Metadata\Photos\Version-2\Framework
+  cd HST-Metadata-Photos\Version-2\Framework
   ```
 
 ### Verify Repository Structure
 
 - [ ] Confirm the following key files and directories exist:
   ```
-  HST-Metadata\Photos\Version-2\Framework\
+  HST-Metadata-Photos\Version-2\Framework\
   ├── hstl_framework.py          # Main CLI entry point
   ├── requirements.txt           # Python dependencies
   ├── gui\                       # GUI application files
@@ -148,7 +148,7 @@ You'll need this path later.
   └── INSTALLATION.md            # Detailed installation guide
   ```
 
-**Framework Path:** `%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework`
+**Framework Path:** `%USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework`
 
 ---
 
@@ -166,7 +166,7 @@ You'll need this path later.
 
 - [ ] Navigate to the Framework directory:
   ```powershell
-  cd /d "%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework"
+  cd /d "%USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework"
   ```
 - [ ] Install all dependencies from requirements.txt:
   ```powershell
@@ -292,7 +292,7 @@ The HPM system uses Google Sheets API for collaborative metadata management.
 - [ ] Click **Download JSON** (download icon next to your OAuth 2.0 Client ID)
 - [ ] Save the file as `client_secret.json` in the Framework directory:
   ```
-  %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework\client_secret.json
+  %USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework\client_secret.json
   ```
 
 **Important:** Keep this file secure - it contains sensitive OAuth credentials.
@@ -342,7 +342,7 @@ The HPM Launcher provides one-click startup for the HPM GUI application.
 - [ ] Right-click on your Desktop → **New** → **Shortcut**
 - [ ] Target location:
   ```
-  "%USERPROFILE%\winpython\WPy64-31201b5\python-3.12.x.amd64\python.exe" "%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework\launcher\launcher.py"
+  "%USERPROFILE%\winpython\WPy64-31201b5\python-3.12.x.amd64\python.exe" "%USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework\launcher\launcher.py"
   ```
   - Replace `python-3.12.x.amd64` with your actual Python directory name
 - [ ] Name: `HPM Launcher`
@@ -399,7 +399,7 @@ The HPM Launcher provides one-click startup for the HPM GUI application.
 ### Alternate manual start of HPM System from users home directory 
 
 -  C:\Users\laustin\winpython\WPy64-31201b5\scripts\activate.bat
--  cd .\Projects\HST-Metadata\Photos\Version-2\Framework\
+-  cd .\Projects\HST-Metadata-Photos\Version-2\Framework\
 -  python .\gui\hstl_gui.py
 
 
@@ -448,14 +448,14 @@ python launcher\launcher.py
 
 # Method 2: Direct startup
 call "%USERPROFILE%\winpython\WPy64-31201b5\scripts\activate.bat"
-cd /d "%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework"
+cd /d "%USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework"
 python gui\hstl_gui.py
 ```
 
 **Start HPM CLI:**
 ```powershell
 call "%USERPROFILE%\winpython\WPy64-31201b5\scripts\activate.bat"
-cd /d "%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework"
+cd /d "%USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework"
 python hstl_framework.py --help
 ```
 
@@ -473,7 +473,7 @@ If you encounter issues, refer to:
 | Component | Status | Location |
 |-----------|--------|----------|
 | WinPython | ✓ | `%USERPROFILE%\winpython\WPy64-31201b5\` |
-| HPM Framework | ✓ | `%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework\` |
+| HPM Framework | ✓ | `%USERPROFILE%\Projects\HST-Metadata-Photos\Version-2\Framework\` |
 | Python Packages | ✓ | Installed via pip in WinPython environment |
 | ExifTool | ✓ | `C:\Program Files\ExifTool\` (in system PATH) |
 | Google Credentials | ✓ | `client_secret.json` in Framework directory |

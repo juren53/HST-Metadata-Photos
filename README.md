@@ -11,7 +11,7 @@ A Python/PyQt6 GUI application for managing the complete HSTL Photo Metadata Pro
 Download the latest pre-built Windows executable from the GitHub Releases page:
 
 ```
-https://github.com/juren53/HST-Metadata/releases
+https://github.com/juren53/HST-Metadata-Photos/releases
 ```
 
 Download `HPM.exe` from the latest release, place it where you want to run it from, and double-click to launch. No Python installation required.

@@ -69,7 +69,7 @@ class MainWindow(QMainWindow):
 
         # Initialize version checker
         self.version_checker = GitHubVersionChecker(
-            repo_url="juren53/HST-Metadata", current_version=__version__, timeout=10
+            repo_url="juren53/HST-Metadata-Photos", current_version=__version__, timeout=10
         )
 
         # Initialize git updater
@@ -814,7 +814,7 @@ class MainWindow(QMainWindow):
         user_guide_path = Path(__file__).parent.parent / "docs" / "USER_GUIDE.md"
 
         # GitHub fallback URL
-        github_url = "https://github.com/juren53/HST-Metadata/blob/master/Photos/Version-2/Framework/docs/USER_GUIDE.md"
+        github_url = "https://github.com/juren53/HST-Metadata-Photos/blob/master/Version-2/Framework/docs/USER_GUIDE.md"
 
         if user_guide_path.exists():
             # Try to open with default markdown viewer or text editor
@@ -857,7 +857,7 @@ class MainWindow(QMainWindow):
         changelog_path = Path(__file__).parent.parent / "CHANGELOG.md"
 
         # GitHub fallback URL
-        github_url = "https://github.com/juren53/HST-Metadata/blob/master/Photos/Version-2/Framework/CHANGELOG.md"
+        github_url = "https://github.com/juren53/HST-Metadata-Photos/blob/master/Version-2/Framework/CHANGELOG.md"
 
         if changelog_path.exists():
             # Try to open with default markdown viewer or text editor
@@ -932,7 +932,7 @@ class MainWindow(QMainWindow):
         from PyQt6.QtGui import QDesktopServices
         from PyQt6.QtCore import QUrl
 
-        issue_tracker_url = "https://github.com/juren53/HST-Metadata/issues"
+        issue_tracker_url = "https://github.com/juren53/HST-Metadata-Photos/issues"
 
         try:
             # Try to open with system default browser
@@ -1248,7 +1248,7 @@ class MainWindow(QMainWindow):
                 "Not a Git Repository",
                 "This installation is not in a git repository.\n\n"
                 "To update, please download the latest release from GitHub:\n"
-                "https://github.com/juren53/HST-Metadata/releases",
+                "https://github.com/juren53/HST-Metadata-Photos/releases",
             )
             return
 

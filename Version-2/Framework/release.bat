@@ -103,7 +103,7 @@ echo  Release v%VERSION% complete!
 echo ============================================
 echo.
 echo  Tag:     v%VERSION%
-echo  Release: https://github.com/juren53/HST-Metadata/releases/tag/v%VERSION%
+echo  Release: https://github.com/juren53/HST-Metadata-Photos/releases/tag/v%VERSION%
 echo  Binary:  %USERPROFILE%\bin\HPM.exe
 echo.
 pause

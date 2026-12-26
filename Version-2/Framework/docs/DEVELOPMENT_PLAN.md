@@ -6,12 +6,12 @@ The HSTL Photo Framework is an umbrella application that orchestrates all compon
 
 ## Repository Information
 
-- **GitHub Repository**: https://github.com/juren53/HST-Metadata
+- **GitHub Repository**: https://github.com/juren53/HST-Metadata-Photos
 - **Framework Branch**: `master` (main branch)
 - **Development Branch**: `framework-setup` (development work)
 - **Local Repository**: `C:\Users\jimur\Projects\HST-Metadata`
 - **Framework Path**: `Photos/Version-2/Framework/`
-- **GitHub URL**: https://github.com/juren53/HST-Metadata/tree/master/Photos/Version-2/Framework
+- **GitHub URL**: https://github.com/juren53/HST-Metadata-Photos/tree/master/Version-2/Framework
 - **Current Status**: Core framework implemented and deployed to master branch
 
 ## Project Structure

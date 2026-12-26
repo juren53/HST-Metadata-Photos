@@ -1,6 +1,6 @@
 # HPM - Installation Guide (Running from Source)
 
-This guide covers how to download and run HPM from the Python source code. If you just want to run the application on Windows, download `HPM.exe` from the [GitHub Releases page](https://github.com/juren53/HST-Metadata/releases) instead — no Python required.
+This guide covers how to download and run HPM from the Python source code. If you just want to run the application on Windows, download `HPM.exe` from the [GitHub Releases page](https://github.com/juren53/HST-Metadata-Photos/releases) instead — no Python required.
 
 ## Prerequisites
 
@@ -12,20 +12,22 @@ This guide covers how to download and run HPM from the Python source code. If yo
 
 ### Option A: Download a ZIP (no Git required)
 
-1. Go to [https://github.com/juren53/HST-Metadata/releases](https://github.com/juren53/HST-Metadata/releases)
+1. Go to [https://github.com/juren53/HST-Metadata-Photos/releases](https://github.com/juren53/HST-Metadata-Photos/releases)
 2. Under the latest release, click **Source code (zip)**
 3. Extract the archive to your preferred location
 4. Navigate into the Framework folder:
 
 ```powershell
-cd HST-Metadata-<version>\Photos\Version-2\Framework
+cd HST-Metadata-Photos-<version>\Version-2\Framework
 ```
+
+In v1.9.2 and earlier the folder is `HST-Metadata-Photos-<version>\Photos\Version-2\Framework`.
 
 ### Option B: Clone with Git
 
 ```powershell
-git clone https://github.com/juren53/HST-Metadata.git
-cd HST-Metadata\Photos\Version-2\Framework
+git clone https://github.com/juren53/HST-Metadata-Photos.git
+cd HST-Metadata-Photos\Version-2\Framework
 ```
 
 ## Step 2: Launch HPM

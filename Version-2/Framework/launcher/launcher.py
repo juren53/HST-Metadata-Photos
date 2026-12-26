@@ -17,7 +17,7 @@ CONFIG_FILE = SCRIPT_DIR / "launcher_config.json"
 
 # Default configuration
 DEFAULT_CONFIG = {
-    "base_directory": "%USERPROFILE%\\Projects\\HST-Metadata\\Photos\\Version-2\\Framework",
+    "base_directory": "%USERPROFILE%\\Projects\\HST-Metadata\\Version-2\\Framework",
     "winpython_activate": "%USERPROFILE%\\winpython\\WPy64-31201b5\\scripts\\activate.bat",
     "gui_script": "gui\\hstl_gui.py",
     "script_timeout": 300,
@@ -78,6 +78,28 @@ def load_config():
         for key, value in DEFAULT_CONFIG.items():
             expanded_config[key] = expand_env_vars(value)
         return expanded_config
+
+
+def resolve_base_directory(config):
+    """Find the Framework folder when the configured base directory has no GUI script.
+
+    launcher_config.json is written once and kept, so it can still hold the path from
+    before the repo dropped its Photos folder. Try that path without "Photos", then the
+    Framework folder this launcher is in, which covers clones under any folder name.
+    The config file is not changed.
+    """
+    base_dir = Path(config.get("base_directory"))
+    gui_script = config.get("gui_script")
+    if (base_dir / gui_script).exists():
+        return
+    candidates = [SCRIPT_DIR.parent]
+    if base_dir.parts[-3:] == ("Photos", "Version-2", "Framework"):
+        candidates.insert(0, base_dir.parents[2] / "Version-2" / "Framework")
+    for candidate in candidates:
+        if (candidate / gui_script).exists():
+            logging.warning(f"No GUI script in {base_dir}, using {candidate}")
+            config["base_directory"] = str(candidate)
+            return
 
 
 def check_paths_exist(config):
@@ -179,6 +201,8 @@ def main():
 
     script_timeout = config.get("script_timeout", 300)
     show_success = config.get("show_success_message", False)
+
+    resolve_base_directory(config)
 
     # Check for missing required paths
     missing_paths = check_paths_exist(config)

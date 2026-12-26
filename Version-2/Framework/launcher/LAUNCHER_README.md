@@ -4,7 +4,7 @@ A robust Python-based launcher for the HSTL Photo Metadata (HPM) system. Launche
 
 ## Features
 
-- **Local Directory Execution**: Launches HPM from C:\Users\jimur\Projects\HST-Metadata\Photos\Version-2\Framework
+- **Local Directory Execution**: Launches HPM from C:\Users\jimur\Projects\HST-Metadata\Version-2\Framework
 - **WinPython Integration**: Automatically activates WinPython environment
 - **Path Validation**: Verifies all required paths exist before execution
 - **Error Handling**: Comprehensive error checking and user-friendly messages
@@ -61,19 +61,19 @@ The launcher can be run directly from its directory without installation:
 
 **Using WinPython:**
 ```bash
-cd %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework\launcher
+cd %USERPROFILE%\Projects\HST-Metadata\Version-2\Framework\launcher
 %USERPROFILE%\winpython\WPy64-313110\python\python.exe launcher.py
 ```
 
 **If Python is in PATH:**
 ```bash
-cd %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework\launcher
+cd %USERPROFILE%\Projects\HST-Metadata\Version-2\Framework\launcher
 python launcher.py
 ```
 
 **One-liner (works from anywhere):**
 ```bash
-%USERPROFILE%\winpython\WPy64-313110\python\python.exe %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework\launcher\launcher.py
+%USERPROFILE%\winpython\WPy64-313110\python\python.exe %USERPROFILE%\Projects\HST-Metadata\Version-2\Framework\launcher\launcher.py
 ```
 
 The launcher automatically:
@@ -114,7 +114,7 @@ Edit `launcher_config.json` to customize the launcher:
 
 ```json
 {
-    "base_directory": "%USERPROFILE%\\Projects\\HST-Metadata\\Photos\\Version-2\\Framework",
+    "base_directory": "%USERPROFILE%\\Projects\\HST-Metadata\\Version-2\\Framework",
     "winpython_activate": "%USERPROFILE%\\winpython\\WPy64-313110\\scripts\\activate.bat",
     "gui_script": "gui\\hstl_gui.py",
     "script_timeout": 300,

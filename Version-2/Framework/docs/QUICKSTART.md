@@ -40,7 +40,7 @@ If you prefer to start the HPM application manually or need to troubleshoot, fol
 
 2. **Navigate to Framework directory:**
    ```powershell
-   cd /d "C:\Users\<YourUsername>\Projects\HST-Metadata\Photos\Version-2\Framework"
+   cd /d "C:\Users\<YourUsername>\Projects\HST-Metadata\Version-2\Framework"
    ```
 
 3. **Launch the GUI application:**
@@ -52,7 +52,7 @@ If you prefer to start the HPM application manually or need to troubleshoot, fol
 
 **Alternative - Single Command Line:**
 ```powershell
-call "%USERPROFILE%\winpython\WPy64-31201b5\scripts\activate.bat" && cd /d "%USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework" && python gui\hstl_gui.py
+call "%USERPROFILE%\winpython\WPy64-31201b5\scripts\activate.bat" && cd /d "%USERPROFILE%\Projects\HST-Metadata\Version-2\Framework" && python gui\hstl_gui.py
 ```
 
 ## Setting Up a New Batch Project

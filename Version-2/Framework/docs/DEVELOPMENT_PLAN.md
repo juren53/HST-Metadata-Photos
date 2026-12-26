@@ -10,14 +10,14 @@ The HSTL Photo Framework is an umbrella application that orchestrates all compon
 - **Framework Branch**: `master` (main branch)
 - **Development Branch**: `framework-setup` (development work)
 - **Local Repository**: `C:\Users\jimur\Projects\HST-Metadata`
-- **Framework Path**: `Photos/Version-2/Framework/`
+- **Framework Path**: `Version-2/Framework/`
 - **GitHub URL**: https://github.com/juren53/HST-Metadata-Photos/tree/master/Version-2/Framework
 - **Current Status**: Core framework implemented and deployed to master branch
 
 ## Project Structure
 
 ```
-C:\Users\jimur\Projects\HST-Metadata\Photos\Version-2\Framework\
+C:\Users\jimur\Projects\HST-Metadata\Version-2\Framework\
 ├── hstl_framework.py              # Main CLI entry point
 ├── config/
 │   ├── __init__.py

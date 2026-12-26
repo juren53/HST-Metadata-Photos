@@ -21,7 +21,7 @@ REM If batch file is on F:\, then USB_DRIVE = F:
 
 ```batch
 set WINPYTHON_ACTIVATE=%USB_DRIVE%\WinPython\WPy64-31201b5\scripts\activate.bat
-set FRAMEWORK_DIR=%USB_DRIVE%\Projects\HST-Metadata\Photos\Version-2\Framework
+set FRAMEWORK_DIR=%USB_DRIVE%\Projects\HST-Metadata\Version-2\Framework
 ```
 
 ### Step 3: Use the Portable Launcher
@@ -86,7 +86,7 @@ Edit these lines in `LAUNCH_HPM_PORTABLE.bat` to match your USB structure:
 ```batch
 REM Line 15-17: Adjust these paths
 set WINPYTHON_ACTIVATE=%USB_DRIVE%\WinPython\WPy64-31201b5\scripts\activate.bat
-set FRAMEWORK_DIR=%USB_DRIVE%\Projects\HST-Metadata\Photos\Version-2\Framework
+set FRAMEWORK_DIR=%USB_DRIVE%\Projects\HST-Metadata\Version-2\Framework
 set GUI_SCRIPT=gui\hstl_gui.py
 ```
 

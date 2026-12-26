@@ -54,7 +54,7 @@ echo USB Drive detected: %USB_DRIVE%
 
 REM Define paths relative to USB drive root
 set WINPYTHON_ACTIVATE=%USB_DRIVE%\WinPython\WPy64-31201b5\scripts\activate.bat
-set FRAMEWORK_DIR=%USB_DRIVE%\Projects\HST-Metadata\Photos\Version-2\Framework
+set FRAMEWORK_DIR=%USB_DRIVE%\Projects\HST-Metadata\Version-2\Framework
 set GUI_SCRIPT=gui\hstl_gui.py
 
 REM Validate that required paths exist
@@ -172,7 +172,7 @@ def detect_usb_paths(config):
         usb_drive = script_location.drive + "\\"
 
         # Set paths relative to USB drive
-        config["base_directory"] = f"{usb_drive}Projects\\HST-Metadata\\Photos\\Version-2\\Framework"
+        config["base_directory"] = f"{usb_drive}Projects\\HST-Metadata\\Version-2\\Framework"
         config["winpython_activate"] = f"{usb_drive}WinPython\\WPy64-31201b5\\scripts\\activate.bat"
 
         logging.info(f"USB drive detected: {usb_drive}")

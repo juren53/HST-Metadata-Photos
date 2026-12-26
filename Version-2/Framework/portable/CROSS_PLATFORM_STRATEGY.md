@@ -53,7 +53,7 @@ echo
 
 # Define paths relative to USB mount
 PYTHON_DIR="$USB_DRIVE/WinPython/WPy64-31201b5"
-FRAMEWORK_DIR="$USB_DRIVE/Projects/HST-Metadata/Photos/Version-2/Framework"
+FRAMEWORK_DIR="$USB_DRIVE/Projects/HST-Metadata/Version-2/Framework"
 GUI_SCRIPT="gui/hstl_gui.py"
 
 echo "Checking required paths..."

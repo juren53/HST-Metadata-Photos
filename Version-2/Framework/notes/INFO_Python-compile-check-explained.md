@@ -26,7 +26,7 @@ python -m py_compile path/to/file.py
 ### Example from HPM Project
 
 ```bash
-python -m py_compile C:\Users\jimur\Projects\HST-Metadata\Photos\Version-2\Framework\gui\main_window.py
+python -m py_compile C:\Users\jimur\Projects\HST-Metadata\Version-2\Framework\gui\main_window.py
 ```
 
 ## What the Command Does

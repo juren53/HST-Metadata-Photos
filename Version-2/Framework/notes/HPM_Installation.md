@@ -316,7 +316,7 @@ The HPM Launcher provides one-click startup for the HPM GUI application.
 - [ ] Verify the paths match your installation:
   ```json
   {
-      "base_directory": "%USERPROFILE%\\Projects\\HST-Metadata\\Photos\\Version-2\\Framework",
+      "base_directory": "%USERPROFILE%\\Projects\\HST-Metadata-Photos\\Version-2\\Framework",
       "winpython_activate": "%USERPROFILE%\\winpython\\WPy64-31201b5\\scripts\\activate.bat",
       "gui_script": "gui\\hstl_gui.py",
       "script_timeout": 300,

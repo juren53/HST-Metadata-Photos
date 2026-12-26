@@ -16,7 +16,7 @@ This method switches your local repository to a specific version.
 
 Navigate to your HPM Framework directory:
 ```bash
-cd %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework
+cd %USERPROFILE%\Projects\HST-Metadata\Version-2\Framework
 ```
 
 ### Step 2: Check Available Versions
@@ -56,6 +56,8 @@ This puts you in "detached HEAD" state - you can view and run the code but shoul
 git checkout -b testing-v0.1.5 v0.1.5
 ```
 This creates a new branch named `testing-v0.1.5` starting from version 0.1.5.
+
+**Folder location:** in v1.9.2 and earlier, the Framework folder is `Photos\Version-2\Framework` inside the repository, so change to that folder after checking out one of those versions. From v1.9.3 on it is `Version-2\Framework`.
 
 ### Step 5: Verify the Version
 

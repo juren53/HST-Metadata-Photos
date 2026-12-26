@@ -11,7 +11,7 @@ HPM (HSTL Photo Metadata) requires ExifTool to read and write image metadata. Th
 1. Open PowerShell or Command Prompt
 2. Navigate to the HPM Framework directory:
    ```powershell
-   cd %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework
+   cd %USERPROFILE%\Projects\HST-Metadata\Version-2\Framework
    ```
 
 3. Run the setup script:

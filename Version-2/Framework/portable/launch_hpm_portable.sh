@@ -23,7 +23,7 @@ echo
 # Define paths relative to mount point
 # Note: On Linux, adjust these paths to match where you're testing
 # On Windows USB, they would be: WinPython\..., Projects\...
-FRAMEWORK_DIR="$USB_MOUNT/Projects/HST-Metadata/Photos/Version-2/Framework"
+FRAMEWORK_DIR="$USB_MOUNT/Projects/HST-Metadata/Version-2/Framework"
 GUI_SCRIPT="gui/hstl_gui.py"
 
 # For Linux testing, you might use system Python instead of WinPython

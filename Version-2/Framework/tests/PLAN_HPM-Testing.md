@@ -4,7 +4,7 @@
 - **Version:** 1.0
 - **Created:** Wed 15 Jan 2026 11:55:00 PM CST
 - **Project:** HSTL Photo Framework (HPM)
-- **Location:** `C:\Users\jimur\Projects\HST-Metadata\Photos\Version-2\Framework`
+- **Location:** `C:\Users\jimur\Projects\HST-Metadata\Version-2\Framework`
 
 ---
 

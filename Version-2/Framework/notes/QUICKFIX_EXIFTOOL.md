@@ -65,7 +65,7 @@ powershell -ExecutionPolicy Bypass -File .\setup_exiftool.ps1
 
 **Solution:** Make sure you're in the Framework directory:
 ```powershell
-cd %USERPROFILE%\Projects\HST-Metadata\Photos\Version-2\Framework
+cd %USERPROFILE%\Projects\HST-Metadata\Version-2\Framework
 ```
 
 ### Problem: ExifTool still not found after restart

@@ -20,7 +20,7 @@ Step 2 (CSV Conversion) requires Google API credentials to access Google Sheets.
 
 Place the credential files in the **Framework directory**:
 ```
-C:\Users\jimur\Projects\HST-Metadata\Photos\Version-2\Framework\
+C:\Users\jimur\Projects\HST-Metadata\Version-2\Framework\
 ├── client_secret_562755451687-9rpcl9hgjpkkamhu935p5a1gqcj06ot7.apps.googleusercontent.com.json
 └── token.json.backup (or token_sheets.pickle)
 ```
